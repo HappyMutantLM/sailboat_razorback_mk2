@@ -1,0 +1,11 @@
+adafruit/Adafruit BusIO @ ^1.16.0
+adafruit/Adafruit Zero DMA Library @ ^1.1.1
+jgromes/RadioLib @ ^6.6.0
+adafruit/Adafruit PWM Servo Driver Library @ ^2.4.1
+adafruit/Adafruit SPIFlash @ ^4.3.4
+adafruit/Adafruit Unified Sensor @ ^1.1.14
+adafruit/Adafruit INA219 @ ^1.2.3
+adafruit/Adafruit GPS Library @ ^1.7.5
+adafruit/Adafruit BNO08x @ ^1.2.5
+adafruit/Adafruit TinyUSB Library @ 2.4.0
+adafruit/Adafruit NeoPixel @ ^1.12.0
